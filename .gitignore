@@ -262,3 +262,15 @@ __pycache__/
 Streamlitcode/models/checkpoints/
 models/checkpoints/
 checkpoints/
+# Ignore all models and checkpoints
+models/checkpoints/
+Streamlitcode/models/checkpoints/
+*.pth
+*.pt
+*.pkl
+*.h5
+*.ckpt
+*.onnx
+
+# Ignore deployment checkpoints
+models/checkpoints/deployment/
