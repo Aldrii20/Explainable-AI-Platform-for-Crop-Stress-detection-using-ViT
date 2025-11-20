@@ -1,0 +1,5 @@
+Training Accuracy: 81.0% (18,900 samples)
+Validation Accuracy: 78.0% (4,050 samples)
+Test Accuracy: 74.5% (4,050 samples)
+Training Loss: 0.74
+Validation Loss: 0.70

@@ -1,0 +1,34 @@
+{
+  "model_class": "EuroSATViT",
+  "val_accuracy": 0.6945679012345679,
+  "epoch": 0,
+  "num_classes": 10,
+  "class_names": [
+    "AnnualCrop",
+    "Forest",
+    "HerbaceousVegetation",
+    "Highway",
+    "Industrial",
+    "Pasture",
+    "PermanentCrop",
+    "Residential",
+    "River",
+    "SeaLake"
+  ],
+  "timestamp": "2025-09-21T18:55:43.479363",
+  "model_config": {
+    "backbone": "vit_small_patch16_224",
+    "num_classes": 10,
+    "num_channels": 13,
+    "pretrained": false,
+    "dropout_rate": 0.2,
+    "attention_dropout": 0.15,
+    "path_drop_rate": 0.1,
+    "spectral_attention": true,
+    "vegetation_indices": true,
+    "hidden_dim": 384,
+    "mlp_ratio": 3,
+    "save_dir": "D:\\Final_year_project\\Code\\models\\checkpoints",
+    "checkpoint_memory_efficient": true
+  }
+}

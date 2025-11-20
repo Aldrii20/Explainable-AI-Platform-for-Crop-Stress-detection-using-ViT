@@ -1,0 +1,36 @@
+# Core PyTorch
+torch
+torchvision  
+torchaudio
+
+# Scientific computing
+numpy
+scipy
+scikit-learn
+
+# Computer vision and ML
+opencv-python
+albumentations
+timm
+rasterio
+
+# Data and visualization
+pandas
+matplotlib
+seaborn
+
+# Utilities
+tqdm
+pillow
+psutil
+
+# Explainability (if available)
+captum
+grad-cam
+
+# Web framework
+flask
+flask-cors
+
+# Other
+pathlib2

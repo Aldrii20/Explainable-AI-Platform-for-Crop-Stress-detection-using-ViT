@@ -1,0 +1,254 @@
+[
+  {
+    "question": "What does the RGB composite show about the land?",
+    "answer": "It shows how the surface looks in natural colors (red, green, blue), similar to a standard photo."
+  },
+  {
+    "question": "Why does the False Color image highlight vegetation differently?",
+    "answer": "False Color uses infrared and red bands; healthy plants reflect more in infrared, so they appear bright."
+  },
+  {
+    "question": "What information does the Agriculture Composite emphasize?",
+    "answer": "It mixes shortwave, infrared, and visible bands to highlight crop conditions and soil differences."
+  },
+  {
+    "question": "What does the Vision Transformer (ViT) attention map mean?",
+    "answer": "It shows which parts of the image the model focused on most when making its prediction."
+  },
+  {
+    "question": "How does Grad-CAM help explain the model’s decision?",
+    "answer": "Grad-CAM highlights important regions by using gradients from the neural network layers."
+  },
+  {
+    "question": "Why do some regions glow brighter in the attention maps?",
+    "answer": "Bright areas are where the model found strong evidence for its classification."
+  },
+  {
+    "question": "If a region is dark in Grad-CAM, does that mean it was ignored?",
+    "answer": "Yes, darker zones had little or no influence on the decision."
+  },
+  {
+    "question": "What’s the difference between model attention and vegetation indices?",
+    "answer": "Attention shows what the AI noticed, while indices are calculated formulas for plant health."
+  },
+  {
+    "question": "Why are multiple visualizations needed for the same field?",
+    "answer": "Each one highlights a different factor, such as color, water stress, or vegetation density."
+  },
+  {
+    "question": "How should a farmer interpret these colored maps in practice?",
+    "answer": "Bright or strong areas usually mean healthy or stressed zones depending on the index used."
+  },
+
+  {
+    "question": "What is NDVI and what does it measure?",
+    "answer": "Normalized Difference Vegetation Index; it measures greenness and plant health."
+  },
+  {
+    "question": "If NDVI is high, what does that suggest about vegetation health?",
+    "answer": "High NDVI usually means dense, healthy, and photosynthetically active plants."
+  },
+  {
+    "question": "If NDVI is low or negative, what might it mean?",
+    "answer": "It suggests bare soil, stressed vegetation, or even water surfaces."
+  },
+  {
+    "question": "What does EVI stand for and when is it more useful than NDVI?",
+    "answer": "Enhanced Vegetation Index; it works better in dense forests and reduces soil/background effects."
+  },
+  {
+    "question": "If EVI is higher than NDVI, what does that indicate?",
+    "answer": "It means vegetation is dense, and EVI captured details NDVI might miss."
+  },
+  {
+    "question": "What is NDWI used for?",
+    "answer": "Normalized Difference Water Index; it measures water content in vegetation and soil."
+  },
+  {
+    "question": "What does a positive NDWI suggest?",
+    "answer": "It usually means good water content or moisture in plants."
+  },
+  {
+    "question": "What does a negative NDWI suggest?",
+    "answer": "It often points to water stress, dryness, or non-vegetated surfaces."
+  },
+  {
+    "question": "What is MSI and what does a high value imply?",
+    "answer": "Moisture Stress Index; a high MSI often means plants are under stress due to lack of water."
+  },
+  {
+    "question": "What is NDRE and why is it important for chlorophyll measurement?",
+    "answer": "Normalized Difference Red-Edge Index; it is sensitive to chlorophyll levels and early stress."
+  },
+
+  {
+    "question": "If NDRE is low, what might that indicate about plant health?",
+    "answer": "It can mean low chlorophyll, nutrient deficiencies, or early stress."
+  },
+  {
+    "question": "What does SAVI measure and when should it be used?",
+    "answer": "Soil Adjusted Vegetation Index; it is used where soil background strongly affects NDVI."
+  },
+  {
+    "question": "How does soil background affect indices like NDVI vs SAVI?",
+    "answer": "SAVI corrects soil influence, making it more reliable in sparse vegetation areas."
+  },
+  {
+    "question": "Why are multiple vegetation indices used together instead of just one?",
+    "answer": "Different indices capture greenness, water content, or chlorophyll separately."
+  },
+  {
+    "question": "How do these indices help detect stress before it’s visible?",
+    "answer": "They reveal internal changes in plants (water or pigment loss) before leaves look damaged."
+  },
+
+  {
+    "question": "What are spectral bands in satellite imagery?",
+    "answer": "They are slices of light wavelengths captured separately, like red, green, blue, infrared."
+  },
+  {
+    "question": "Why are some bands more important than others in classification?",
+    "answer": "Certain wavelengths highlight key plant properties like water, pigment, or structure."
+  },
+  {
+    "question": "How does the 'Spectral Band Importance' chart help interpretation?",
+    "answer": "It shows which wavelengths the model relied on most for its decision."
+  },
+  {
+    "question": "If one band has very high importance, what does that mean?",
+    "answer": "It means that band was critical for distinguishing the class."
+  },
+  {
+    "question": "Which bands are typically linked to chlorophyll content?",
+    "answer": "Red and red-edge bands are most sensitive to chlorophyll."
+  },
+
+  {
+    "question": "Which bands indicate water content in crops?",
+    "answer": "Shortwave infrared (SWIR) and NDWI-related bands are used for moisture detection."
+  },
+  {
+    "question": "What role does the red-edge band play in vegetation monitoring?",
+    "answer": "It shows where reflectance rapidly shifts due to chlorophyll, useful for early stress detection."
+  },
+  {
+    "question": "Why is SWIR important for soil and water stress analysis?",
+    "answer": "SWIR reflects changes in moisture levels and soil texture."
+  },
+  {
+    "question": "If a band shows low reflectance, what might that mean about the surface?",
+    "answer": "It means that wavelength is being absorbed, often linked to pigments or water."
+  },
+  {
+    "question": "How can band combinations reveal crop health better than a single band?",
+    "answer": "Ratios or differences between bands cancel noise and highlight plant conditions."
+  },
+
+  {
+    "question": "What does the 'Predicted Class' mean in this context?",
+    "answer": "It is the model’s best guess of the land cover type or crop."
+  },
+  {
+    "question": "How should we interpret classification confidence values?",
+    "answer": "They represent probability; higher means more certain, lower means less sure."
+  },
+  {
+    "question": "What if the top class has less than 0.5 confidence?",
+    "answer": "It means uncertainty; results should be used cautiously or with ground checks."
+  },
+  {
+    "question": "Why are multiple classes listed in the probability chart?",
+    "answer": "It shows alternative possibilities the model considered."
+  },
+  {
+    "question": "What does it mean if two classes have similar probabilities?",
+    "answer": "The model is unsure; the land may share features of both classes."
+  },
+
+  {
+    "question": "Is a prediction still useful if confidence is low?",
+    "answer": "Yes, it gives hints but should be cross-verified with other indices or field checks."
+  },
+  {
+    "question": "What threshold should be used to accept or reject a prediction?",
+    "answer": "Usually above 0.5, but it depends on the application’s tolerance for risk."
+  },
+  {
+    "question": "Can the model confuse similar land covers like crops vs pastures?",
+    "answer": "Yes, overlapping features can cause misclassification."
+  },
+  {
+    "question": "Why do non-agricultural classes sometimes appear in top predictions?",
+    "answer": "Because spectral signatures may look similar, e.g., soil vs bare ground vs roads."
+  },
+  {
+    "question": "How can misclassifications be reduced in practice?",
+    "answer": "By adding better training data, preprocessing, and using multiple indices together."
+  },
+
+  {
+    "question": "What does the spectral signature line graph represent?",
+    "answer": "It shows how reflectance changes across wavelengths for the target area."
+  },
+  {
+    "question": "Why does reflectance change with wavelength?",
+    "answer": "Different materials absorb and reflect light differently across wavelengths."
+  },
+  {
+    "question": "What does a steep rise in NIR reflectance mean?",
+    "answer": "It usually indicates healthy vegetation with strong cell structure."
+  },
+  {
+    "question": "How does chlorophyll absorption show up in the graph?",
+    "answer": "It creates dips in the red region where chlorophyll absorbs strongly."
+  },
+  {
+    "question": "What does a dip in red wavelengths usually indicate?",
+    "answer": "High chlorophyll content, as red light is absorbed for photosynthesis."
+  },
+
+  {
+    "question": "How can two crops be differentiated by spectral signature?",
+    "answer": "Each crop has a unique reflectance curve due to structure and pigment differences."
+  },
+  {
+    "question": "What does the shaded region around the curve mean?",
+    "answer": "It shows variability or standard deviation across pixels."
+  },
+  {
+    "question": "If the spectral curve is flat, what might that imply?",
+    "answer": "It could indicate bare soil, built-up land, or stressed vegetation."
+  },
+  {
+    "question": "How do water-stressed plants appear in spectral signatures?",
+    "answer": "They show reduced NIR reflectance and altered SWIR behavior."
+  },
+  {
+    "question": "How do healthy plants differ from unhealthy ones in this graph?",
+    "answer": "Healthy plants reflect strongly in NIR and have sharp red-edge, unhealthy ones do not."
+  },
+
+  {
+    "question": "What does 'vegetation health' mean in these outputs?",
+    "answer": "It describes overall greenness, density, and photosynthetic activity."
+  },
+  {
+    "question": "How do indices translate into actionable advice for farmers?",
+    "answer": "They guide irrigation, fertilization, and pest management decisions."
+  },
+  {
+    "question": "What does 'water stress' mean in this context?",
+    "answer": "It means plants are not getting enough water, affecting growth and yield."
+  },
+  {
+    "question": "Why is nutrient management suggested based on these outputs?",
+    "answer": "Because low chlorophyll or poor growth may point to nutrient deficiencies."
+  },
+  {
+    "question": "How reliable are these satellite-based insights compared to on-ground inspection?",
+    "answer": "They provide early, wide-area monitoring, but field checks confirm exact causes."
+  }
+]
+
+
+

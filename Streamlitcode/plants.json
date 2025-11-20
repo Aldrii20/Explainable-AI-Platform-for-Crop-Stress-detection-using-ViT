@@ -1,0 +1,303 @@
+[
+  {
+    "question": "Why do leaves turn yellow?",
+    "answer": "Yellowing leaves often indicate nutrient deficiencies, overwatering, or poor soil drainage."
+  },
+  {
+    "question": "Why do leaves develop black spots?",
+    "answer": "Black spots are usually caused by fungal infections like black spot disease or anthracnose."
+  },
+  {
+    "question": "What causes powdery white coating on leaves?",
+    "answer": "That’s powdery mildew, a fungal disease that thrives in humid conditions with poor air circulation."
+  },
+  {
+    "question": "Why are my plant’s leaves curling?",
+    "answer": "Leaf curl can be caused by viral infections, pests like aphids, or overwatering."
+  },
+  {
+    "question": "Why do leaves rot?",
+    "answer": "Rot is caused by fungal or bacterial pathogens, often triggered by high humidity and poor ventilation."
+  },
+  {
+    "question": "What causes sudden leaf drop?",
+    "answer": "Sudden leaf drop usually indicates stress from overwatering, root rot, or drastic temperature changes."
+  },
+  {
+    "question": "Why does humidity cause fungal infections?",
+    "answer": "High humidity provides the perfect environment for fungal spores to germinate and spread on leaves."
+  },
+  {
+    "question": "Why does overwatering cause disease?",
+    "answer": "Excess water suffocates roots, encourages pathogens, and weakens the plant’s defenses."
+  },
+  {
+    "question": "What is blight?",
+    "answer": "Blight is a rapid plant disease that causes leaves, stems, or fruits to wither and die, often from fungi or bacteria."
+  },
+  {
+    "question": "What is rust disease?",
+    "answer": "Rust appears as orange, brown, or yellow pustules on leaves, caused by rust fungi that spread in moist air."
+  },
+  {
+    "question": "What is leaf spot disease?",
+    "answer": "Leaf spots are discolored patches caused by fungi, bacteria, or sometimes pests."
+  },
+  {
+    "question": "Why do leaves wilt even when I water?",
+    "answer": "Wilting despite water often means root rot, pest infestation, or vascular wilt disease."
+  },
+  {
+    "question": "What causes mold on leaves?",
+    "answer": "Gray or black mold is caused by fungi like Botrytis, which thrive in damp environments."
+  },
+  {
+    "question": "What is root rot?",
+    "answer": "Root rot is the decay of roots due to fungi or waterlogging, preventing nutrient absorption."
+  },
+  {
+    "question": "Why do fruits rot on the plant?",
+    "answer": "Fruit rot happens when fungi or bacteria infect the fruit, often due to poor airflow and high humidity."
+  },
+  {
+    "question": "What is mosaic virus?",
+    "answer": "Mosaic virus causes mottled yellow and green patterns on leaves, stunting growth and reducing yield."
+  },
+  {
+    "question": "Why do plants need sunlight?",
+    "answer": "Sunlight provides energy for photosynthesis, essential for plant growth and disease resistance."
+  },
+  {
+    "question": "Why is air circulation important for plants?",
+    "answer": "Good airflow reduces humidity around leaves, lowering the risk of fungal diseases."
+  },
+  {
+    "question": "What causes nutrient deficiencies?",
+    "answer": "Poor soil quality, imbalanced fertilization, or pH problems can lead to nutrient deficiencies."
+  },
+  {
+    "question": "Why do plants get stunted growth?",
+    "answer": "Stunted growth can result from nutrient deficiencies, viral infections, or poor soil conditions."
+  },
+  {
+    "question": "What is damping off?",
+    "answer": "Damping off is a fungal disease that kills seedlings at the soil line, often due to overwatering."
+  },
+  {
+    "question": "Why do leaves get burned edges?",
+    "answer": "Burned edges are usually from overfertilization, salt buildup, or heat stress."
+  },
+  {
+    "question": "Why do plants attract pests?",
+    "answer": "Weak or stressed plants release signals that attract pests like aphids and mites."
+  },
+  {
+    "question": "Why do my leaves have holes?",
+    "answer": "Holes are typically caused by chewing insects like caterpillars or beetles."
+  },
+  {
+    "question": "What is downy mildew?",
+    "answer": "Downy mildew is a fungal-like disease that causes yellow patches on leaves with fuzzy growth underneath."
+  },
+  {
+    "question": "Why do stems turn black?",
+    "answer": "Blackened stems are a symptom of stem rot, often from fungal or bacterial infection."
+  },
+  {
+    "question": "What is anthracnose?",
+    "answer": "Anthracnose is a fungal disease that causes dark, sunken lesions on leaves, stems, and fruit."
+  },
+  {
+    "question": "Why does overfertilization cause problems?",
+    "answer": "Too much fertilizer can burn roots, cause salt buildup, and make plants vulnerable to disease."
+  },
+  {
+    "question": "Why does poor drainage cause disease?",
+    "answer": "Poor drainage leads to waterlogging, root suffocation, and increased fungal activity."
+  },
+  {
+    "question": "Why do my plants have weak stems?",
+    "answer": "Weak stems may be caused by low light, overwatering, or nutrient imbalances."
+  },
+  {
+    "question": "What is bacterial wilt?",
+    "answer": "Bacterial wilt clogs plant vessels, causing sudden wilting and death despite sufficient water."
+  },
+  {
+    "question": "What is fusarium wilt?",
+    "answer": "Fusarium wilt is a soil-borne fungal disease that blocks water transport in plants."
+  },
+  {
+    "question": "Why do plants get fungal infections?",
+    "answer": "Fungi thrive in humid, wet, and warm conditions where plant defenses are weak."
+  },
+  {
+    "question": "Why are my leaves turning brown?",
+    "answer": "Brown leaves can result from underwatering, heat stress, or fungal infection."
+  },
+  {
+    "question": "What is gray mold?",
+    "answer": "Gray mold is Botrytis fungus, appearing as fuzzy gray growth on leaves, stems, and flowers."
+  },
+  {
+    "question": "Why does low sunlight harm plants?",
+    "answer": "Low light reduces photosynthesis, weakening plants and making them more disease-prone."
+  },
+  {
+    "question": "Why do leaves get chlorosis?",
+    "answer": "Chlorosis (yellowing between veins) is caused by iron or magnesium deficiency."
+  },
+  {
+    "question": "Why do plants fail to flower?",
+    "answer": "Poor light, nutrient imbalance, or disease stress can prevent flowering."
+  },
+  {
+    "question": "Why do fruits crack?",
+    "answer": "Uneven watering or rapid growth causes fruit skin to split open."
+  },
+  {
+    "question": "Why do leaves wrinkle?",
+    "answer": "Wrinkled leaves may be due to viral infection or pest activity."
+  },
+  {
+    "question": "What is canker disease?",
+    "answer": "Canker is a bacterial or fungal infection that causes sunken, dead patches on stems and branches."
+  },
+  {
+    "question": "Why do plants need nitrogen?",
+    "answer": "Nitrogen is essential for chlorophyll and leaf growth, preventing yellowing and stunting."
+  },
+  {
+    "question": "Why do plants need potassium?",
+    "answer": "Potassium strengthens cell walls, improves disease resistance, and enhances fruit quality."
+  },
+  {
+    "question": "Why do plants need phosphorus?",
+    "answer": "Phosphorus is critical for root growth, flowering, and fruit development."
+  },
+  {
+    "question": "What is verticillium wilt?",
+    "answer": "Verticillium wilt is a soil fungus that clogs plant vessels, causing wilting and yellowing."
+  },
+  {
+    "question": "Why do flowers drop prematurely?",
+    "answer": "Stress from heat, water imbalance, or nutrient issues can cause premature flower drop."
+  },
+  {
+    "question": "Why do leaves get veins turning yellow?",
+    "answer": "This is interveinal chlorosis, usually from magnesium or iron deficiency."
+  },
+  {
+    "question": "Why do plants stop growing?",
+    "answer": "Growth stops when conditions are poor: low nutrients, pests, or environmental stress."
+  },
+  {
+    "question": "What is crown rot?",
+    "answer": "Crown rot is a fungal disease that attacks the plant base, especially in waterlogged soil."
+  },
+  {
+    "question": "Why do diseased leaves spread infection?",
+    "answer": "Pathogens produce spores that easily spread by wind, rain, insects, or touch."
+  },
+  {
+    "question": "Why is my plant sick?",
+    "answer": "Plants get sick from too much water, too little water, pests, or germs like fungi and bacteria."
+  },
+  {
+    "question": "Why do leaves fall off?",
+    "answer": "Leaves fall off when the plant is stressed by watering, pests, or disease."
+  },
+  {
+    "question": "Why are leaves soft and weak?",
+    "answer": "Soft leaves often mean overwatering or a fungal infection."
+  },
+  {
+    "question": "Why do leaves smell bad?",
+    "answer": "Bad smell usually comes from rotting caused by bacteria or fungus."
+  },
+  {
+    "question": "Why do plants need water?",
+    "answer": "Water helps plants carry food and stay alive. Without it, they wilt."
+  },
+  {
+    "question": "Why do plants need air?",
+    "answer": "Plants breathe in air for photosynthesis and to stay healthy."
+  },
+  {
+    "question": "Why is too much water bad?",
+    "answer": "Too much water drowns roots and invites fungus."
+  },
+  {
+    "question": "Why is too little water bad?",
+    "answer": "Too little water dries the plant and stops it from making food."
+  },
+  {
+    "question": "Why do plants get weak?",
+    "answer": "Weak plants come from poor soil, little sunlight, or too much stress."
+  },
+  {
+    "question": "Why do plants get spots?",
+    "answer": "Spots are signs of fungi, bacteria, or pests feeding on leaves."
+  },
+  {
+    "question": "Why are leaves turning pale?",
+    "answer": "Pale leaves mean the plant is missing nutrients like iron or nitrogen."
+  },
+  {
+    "question": "Why do plants rot?",
+    "answer": "Rot happens when germs grow in wet, humid places on the plant."
+  },
+  {
+    "question": "Why do plants get holes?",
+    "answer": "Holes are caused by insects like caterpillars chewing the leaves."
+  },
+  {
+    "question": "Why do plants dry up?",
+    "answer": "Dry plants are usually thirsty or in too much sun."
+  },
+  {
+    "question": "Why do plants need sun?",
+    "answer": "Plants use sunlight to make food by photosynthesis."
+  },
+  {
+    "question": "Why do plants get brown tips?",
+    "answer": "Brown tips often mean overfertilizing or salt in the soil."
+  },
+  {
+    "question": "Why are plants turning black?",
+    "answer": "Black areas show fungal disease, rot, or frost damage."
+  },
+  {
+    "question": "Why do plants get white powder?",
+    "answer": "White powder is powdery mildew, a common fungus."
+  },
+  {
+    "question": "Why are plants not growing?",
+    "answer": "They may lack sunlight, water, or nutrients in the soil."
+  },
+  {
+    "question": "Why do leaves get sticky?",
+    "answer": "Sticky leaves come from pests like aphids releasing honeydew."
+  },
+  {
+    "question": "Why do flowers die early?",
+    "answer": "Flowers can die early from heat, lack of water, or disease."
+  },
+  {
+    "question": "Why do fruits rot fast?",
+    "answer": "Fruits rot when fungus or bacteria infect them."
+  },
+  {
+    "question": "Why do leaves fold up?",
+    "answer": "Leaves fold to protect themselves from too much sun, water loss, or pests."
+  },
+  {
+    "question": "Why is my plant turning weak after rain?",
+    "answer": "Too much rain keeps the soil wet, which causes root rot and fungus."
+  },
+  {
+    "question": "Why do plants spread disease?",
+    "answer": "Germs move through air, water, insects, or touching sick leaves."
+  }
+]
+
