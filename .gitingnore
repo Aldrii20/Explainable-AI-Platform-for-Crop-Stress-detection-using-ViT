@@ -250,3 +250,15 @@ __pycache__/
 
 # VS Code settings
 .vscode/
+# Ignore model files and checkpoints
+*.pth
+*.pt
+*.pkl
+*.h5
+*.ckpt
+*.onnx
+
+# Ignore model/checkpoint folders
+Streamlitcode/models/checkpoints/
+models/checkpoints/
+checkpoints/
